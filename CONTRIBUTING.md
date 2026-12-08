@@ -19,11 +19,10 @@ changes are made here.
 You need Java 25 and Docker (the tests start PostgreSQL with Testcontainers).
 
 ```bash
-./mvnw clean verify          # compile, test, and check formatting
-./mvnw spotless:apply        # format the code
+./mvnw clean verify          # compile, test, and check formatting and license headers
+./mvnw spotless:apply license:format   # format the code and add missing headers
 ./mvnw clean verify -Pci     # with coverage, as CI runs it
 ./mvnw clean verify -Ppit    # mutation testing, now and then (not part of CI)
-./mvnw -Plicense com.mycila:license-maven-plugin:check   # license headers
 ```
 
 ### Fuzzing

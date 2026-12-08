@@ -280,6 +280,67 @@
                     </execution>
                 </executions>
             </plugin>
+            <!-- Every source file carries the Apache header, checked in validate beside the
+                 formatting, so a plain build catches a missing one before compiling.
+                 license:format writes the missing ones. -->
+            <plugin>
+                <groupId>com.mycila</groupId>
+                <artifactId>license-maven-plugin</artifactId>
+                <version>${license.plugin.version}</version>
+                <configuration>
+                    <properties>
+                        <owner>${license.owner}</owner>
+                    </properties>
+                    <licenseSets>
+                        <licenseSet>
+                            <inlineHeader><![CDATA[Copyright © ${year} ${owner}
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.]]></inlineHeader>
+                            <excludes>
+                                <exclude>**/README</exclude>
+                                <exclude>**/README.md</exclude>
+                                <!-- **/ also reaches modules the root build walks into but does not
+                                     list, such as migratory-native-tests outside its profile -->
+                                <exclude>**/src/test/resources/**</exclude>
+                                <exclude>**/src/test/libs/**</exclude>
+                                <exclude>**/src/main/resources/**</exclude>
+                                <exclude>LICENSE</exclude>
+                                <exclude>.github/**</exclude>
+                                <exclude>**/*.txt</exclude>
+                                <exclude>**/*.sh</exclude>
+                                <exclude>**/*.md</exclude>
+                                <exclude>specs/**</exclude>
+                                <exclude>docs/**</exclude>
+                                <!-- Local, git-ignored directories: the plugin walks the filesystem,
+                                     not the index, so it would scan them anyway. -->
+                                <exclude>.superpowers/**</exclude>
+                                <exclude>.worktrees/**</exclude>
+                                <exclude>.claude/**</exclude>
+                                <!-- the MkDocs build output -->
+                                <exclude>site/**</exclude>
+                            </excludes>
+                        </licenseSet>
+                    </licenseSets>
+                </configuration>
+                <executions>
+                    <execution>
+                        <phase>validate</phase>
+                        <goals>
+                            <goal>check</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
         </plugins>
     </build>
 
@@ -423,73 +484,6 @@
                                 <arg>loopback</arg>
                             </gpgArguments>
                         </configuration>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-        <profile>
-            <id>license</id>
-            <activation>
-                <activeByDefault>false</activeByDefault>
-            </activation>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>com.mycila</groupId>
-                        <artifactId>license-maven-plugin</artifactId>
-                        <version>${license.plugin.version}</version>
-                        <configuration>
-                            <properties>
-                                <owner>${license.owner}</owner>
-                            </properties>
-                            <licenseSets>
-                                <licenseSet>
-                                    <inlineHeader><![CDATA[Copyright © ${year} ${owner}
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.]]></inlineHeader>
-                                    <excludes>
-                                        <exclude>**/README</exclude>
-                                        <exclude>**/README.md</exclude>
-                                        <!-- **/ also reaches modules the root build walks into but does not
-                                             list, such as migratory-native-tests outside its profile -->
-                                        <exclude>**/src/test/resources/**</exclude>
-                                        <exclude>**/src/test/libs/**</exclude>
-                                        <exclude>**/src/main/resources/**</exclude>
-                                        <exclude>LICENSE</exclude>
-                                        <exclude>.github/**</exclude>
-                                        <exclude>**/*.txt</exclude>
-                                        <exclude>**/*.sh</exclude>
-                                        <exclude>**/*.md</exclude>
-                                        <exclude>specs/**</exclude>
-                                        <exclude>docs/**</exclude>
-                                        <!-- Local, git-ignored directories: the plugin walks the filesystem,
-                                             not the index, so it would scan them anyway. -->
-                                        <exclude>.superpowers/**</exclude>
-                                        <exclude>.worktrees/**</exclude>
-                                        <exclude>.claude/**</exclude>
-                                        <!-- the MkDocs build output -->
-                                        <exclude>site/**</exclude>
-                                    </excludes>
-                                </licenseSet>
-                            </licenseSets>
-                        </configuration>
-                        <executions>
-                            <execution>
-                                <goals>
-                                    <goal>check</goal>
-                                </goals>
-                            </execution>
-                        </executions>
                     </plugin>
                 </plugins>
             </build>
