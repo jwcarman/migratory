@@ -29,7 +29,7 @@ jobs:
         distribution: 'liberica'
         cache: maven
     - name: Check formatting and license headers
-      run: mvn -B -Plicense spotless:check license:check
+      run: mvn -B spotless:check license:check
     - name: Check the agent skill's references match docs/guides and the changelog
       run: |
         mvn -B -N generate-resources

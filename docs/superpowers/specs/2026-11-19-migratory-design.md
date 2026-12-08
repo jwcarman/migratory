@@ -240,7 +240,7 @@ template, CodeQL config; workflows `maven.yml` (build, tests, SonarCloud), `code
 `maven-publish.yml` (on `release: created`), `native.yml` (manual only), `fuzz.yml` (Jazzer).
 
 **Build** (as who's root pom): flatten, enforcer, compiler with `-Werror`, dependency analysis,
-surefire and failsafe, spotless, license headers (`-Plicense`), JaCoCo with a `migratory-coverage`
+surefire and failsafe, spotless, license headers, JaCoCo with a `migratory-coverage`
 aggregate module for SonarCloud, an opt-in PIT profile, and a release profile with Central
 publishing, sources, Javadoc, a CycloneDX SBOM and GPG signing.
 
