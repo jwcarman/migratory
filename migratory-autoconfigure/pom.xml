@@ -98,6 +98,11 @@
             <artifactId>spring-core-test</artifactId>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>org.jwcarman.mimeo</groupId>
+            <artifactId>mimeo</artifactId>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>

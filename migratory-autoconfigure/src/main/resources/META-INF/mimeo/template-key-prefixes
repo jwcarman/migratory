@@ -1,0 +1,3 @@
+# migratory.* settings change what migratory migrates, so contexts that differ in them need
+# separate mimeo templates.
+migratory.
