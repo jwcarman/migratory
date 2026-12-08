@@ -10,7 +10,7 @@ Depend on the starter. Import the BOM to keep migratory's modules aligned:
         <dependency>
             <groupId>org.jwcarman.migratory</groupId>
             <artifactId>migratory-bom</artifactId>
-            <version>0.1.0</version>
+            <version>0.2.0</version>
             <type>pom</type>
             <scope>import</scope>
         </dependency>

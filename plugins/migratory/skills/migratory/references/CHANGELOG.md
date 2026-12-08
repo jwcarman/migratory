@@ -6,6 +6,8 @@ All notable changes to migratory are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-08
+
 ### Added
 
 - **[mimeo](https://github.com/jwcarman/mimeo) templates hold migratory's tables.** Migratory lists
@@ -27,5 +29,6 @@ All notable changes to migratory are documented here. The format follows
 
 - Spring Boot 4.1 or later: built against 4.1.3, and CI also builds and tests on 4.2.0.
 
-[Unreleased]: https://github.com/jwcarman/migratory/compare/0.1.0...HEAD
+[Unreleased]: https://github.com/jwcarman/migratory/compare/0.2.0...HEAD
+[0.2.0]: https://github.com/jwcarman/migratory/releases/tag/0.2.0
 [0.1.0]: https://github.com/jwcarman/migratory/releases/tag/0.1.0
