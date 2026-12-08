@@ -6,6 +6,13 @@ All notable changes to migratory are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **[mimeo](https://github.com/jwcarman/mimeo) templates hold migratory's tables.** Migratory lists
+  its auto-configuration for mimeo's template builds and names `migratory.` as a prefix whose
+  properties change what is migrated, so a test context's copy has the libraries' tables, made before
+  the application's own changelog, with nothing to configure.
+
 ## [0.1.0] - 2026-11-19
 
 ### Added
