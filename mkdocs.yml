@@ -16,7 +16,7 @@
 
 site_name: migratory
 site_description: Liquibase migrations for Spring Boot libraries, discovered and run in order.
-site_url: https://jwcarman.github.io/migratory/
+site_url: https://jwcarman.org/migratory/
 repo_url: https://github.com/jwcarman/migratory
 repo_name: jwcarman/migratory
 edit_uri: edit/main/docs/
@@ -119,5 +119,5 @@ nav:
       - Upgrading: guides/upgrading.md
   - Agent Skill: agent-skill.md
   - Reference:
-      - API (Javadoc): https://jwcarman.github.io/migratory/api/latest/
+      - API (Javadoc): https://jwcarman.org/migratory/api/latest/
       - Changelog: https://github.com/jwcarman/migratory/blob/main/CHANGELOG.md

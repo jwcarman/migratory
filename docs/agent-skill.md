@@ -21,8 +21,8 @@ npx skills add https://github.com/jwcarman/migratory/tree/main/plugins/migratory
 ```
 
 An agent without the skill can still read these docs as Markdown:
-[`llms.txt`](https://jwcarman.github.io/migratory/llms.txt) indexes the guides and
-[`llms-full.txt`](https://jwcarman.github.io/migratory/llms-full.txt) has every guide in one file.
+[`llms.txt`](https://jwcarman.org/migratory/llms.txt) indexes the guides and
+[`llms-full.txt`](https://jwcarman.org/migratory/llms-full.txt) has every guide in one file.
 
 ## What it knows
 

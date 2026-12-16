@@ -29,7 +29,7 @@ application lists nothing, and no library lists the optional pieces that might n
 
 *Are you suggesting coconuts migrate?* No, but your libraries' tables can.
 
-**Documentation: [jwcarman.github.io/migratory](https://jwcarman.github.io/migratory/)**
+**Documentation: [jwcarman.org/migratory](https://jwcarman.org/migratory/)**
 
 ## Requirements
 

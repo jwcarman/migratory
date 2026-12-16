@@ -40,7 +40,7 @@ class MigratoryFailureAnalyzerTest {
     assertThat(analysis.getDescription()).isEqualTo("Two migrations are named 'a': x and y");
     // the message carries its own remedy; the action only points at the guides
     assertThat(analysis.getAction())
-        .contains("https://jwcarman.github.io/migratory/")
+        .contains("https://jwcarman.org/migratory/")
         .doesNotContain("declaration");
     assertThat(analysis.getCause()).isSameAs(failure);
   }

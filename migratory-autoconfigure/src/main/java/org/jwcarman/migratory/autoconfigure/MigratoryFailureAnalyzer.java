@@ -39,7 +39,7 @@ public class MigratoryFailureAnalyzer extends AbstractFailureAnalyzer<MigratoryE
     // each of migratory's messages says what to do; the action only points at the guides
     return new FailureAnalysis(
         description,
-        "Follow the description above. migratory's guides: https://jwcarman.github.io/migratory/",
+        "Follow the description above. migratory's guides: https://jwcarman.org/migratory/",
         cause);
   }
 }
