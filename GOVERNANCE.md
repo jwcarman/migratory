@@ -25,7 +25,7 @@ needs.
 - Where people disagree, the maintainer decides and writes down why in the issue or design
   document.
 - Decisions favor never losing or corrupting an application's data, even at some cost to convenience; see the
-  [changelog rules](https://jwcarman.github.io/migratory/guides/changelog-rules/).
+  [changelog rules](https://jwcarman.org/migratory/guides/changelog-rules/).
 
 ## Becoming a maintainer
 
