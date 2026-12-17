@@ -42,6 +42,11 @@
 
     <properties>
         <maven.deploy.skip>true</maven.deploy.skip>
+        <!-- The examples never reach Maven Central: the shared publish workflow deploys every
+             module, so the Central plugin leaves these out, and they make no SBOM, so none of
+             their files are attached to the GitHub Release. -->
+        <skipPublishing>true</skipPublishing>
+        <cyclonedx.skip>true</cyclonedx.skip>
         <maven.javadoc.skip>true</maven.javadoc.skip>
         <maven.source.skip>true</maven.source.skip>
         <skipPitest>true</skipPitest>
