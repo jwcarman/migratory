@@ -209,32 +209,23 @@
                     </additionalClasspathElements>
                 </configuration>
             </plugin>
+            <!-- PIT runs the tests itself and does not read surefire's configuration, so it gets the
+                 Mockito agents and the second test library too. Plain build configuration, not a
+                 profile: the shared mutation workflow runs mutationCoverage with no profile. -->
+            <plugin>
+                <groupId>org.pitest</groupId>
+                <artifactId>pitest-maven</artifactId>
+                <configuration>
+                    <jvmArgs>
+                        <value>-javaagent:${org.mockito:mockito-core:jar}</value>
+                        <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
+                        <value>-Xshare:off</value>
+                    </jvmArgs>
+                    <additionalClasspathElements>
+                        <additionalClasspathElement>${project.basedir}/src/test/libs/orders</additionalClasspathElement>
+                    </additionalClasspathElements>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
-
-    <profiles>
-        <!-- PIT runs the tests itself and does not read surefire's configuration, so it gets the
-             Mockito agents and the second test library too -->
-        <profile>
-            <id>pit</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.pitest</groupId>
-                        <artifactId>pitest-maven</artifactId>
-                        <configuration>
-                            <jvmArgs>
-                                <value>-javaagent:${org.mockito:mockito-core:jar}</value>
-                                <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
-                                <value>-Xshare:off</value>
-                            </jvmArgs>
-                            <additionalClasspathElements>
-                                <additionalClasspathElement>${project.basedir}/src/test/libs/orders</additionalClasspathElement>
-                            </additionalClasspathElements>
-                        </configuration>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-    </profiles>
 </project>

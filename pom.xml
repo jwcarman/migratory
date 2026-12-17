@@ -27,7 +27,7 @@
     <parent>
         <groupId>org.jwcarman</groupId>
         <artifactId>oss-parent</artifactId>
-        <version>1.1.0</version>
+        <version>1.2.0</version>
         <relativePath/>
     </parent>
 
@@ -219,11 +219,6 @@
                         <licenseSet>
                             <excludes combine.children="append">
                                 <exclude>**/src/test/libs/**</exclude>
-                                <exclude>specs/**</exclude>
-                                <!-- Local, git-ignored directories: the plugin walks the filesystem,
-                                     not the index, so it would scan them anyway. -->
-                                <exclude>.worktrees/**</exclude>
-                                <exclude>.claude/**</exclude>
                             </excludes>
                         </licenseSet>
                     </licenseSets>
@@ -267,29 +262,6 @@
             <modules>
                 <module>migratory-coverage</module>
             </modules>
-        </profile>
-        <!-- Mutation testing, opt-in: ./mvnw -Ppit verify -pl <module> -am
-             Reports land in <module>/target/pit-reports/index.html. The plugin version and
-             settings are oss-parent's; migratory binds it to verify. -->
-        <profile>
-            <id>pit</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.pitest</groupId>
-                        <artifactId>pitest-maven</artifactId>
-                        <executions>
-                            <execution>
-                                <id>pit</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>mutationCoverage</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                </plugins>
-            </build>
         </profile>
     </profiles>
 </project>
