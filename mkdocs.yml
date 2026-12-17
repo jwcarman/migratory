@@ -35,6 +35,9 @@ exclude_docs: |
 
 theme:
   name: material
+  # The header is ink in both colour schemes, so it takes the dark small mark.
+  logo: assets/logo/swallow-small-dark.svg
+  favicon: assets/logo/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -104,6 +107,7 @@ plugins:
 
 extra_css:
   - stylesheets/jwcarman.css
+  - stylesheets/migratory.css
 
 nav:
   - Home: index.md

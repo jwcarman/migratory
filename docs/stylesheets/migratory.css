@@ -1,0 +1,18 @@
+/* migratory's own additions to the shared jwcarman theme. */
+
+/* The swallow-and-coconut mark beside the landing-page title. */
+.md-typeset .jw-hero h1:has(.jw-hero__mark) {
+  display: flex;
+  align-items: center;
+}
+
+.md-typeset .jw-hero__mark {
+  height: 1.1em;
+  width: auto;
+  /*
+   * The mark's drawing spans 17.5 to 82.5 of its 100-unit box: the left margin trims the
+   * 17.5 units before the swallow's wing, so it lines up with the text below, and the
+   * right margin leaves a small gap to the name.
+   */
+  margin: 0 calc(-0.175 * 1.1em + 0.12em) 0 calc(-0.175 * 1.1em);
+}
