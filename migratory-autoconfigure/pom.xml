@@ -33,11 +33,17 @@
     <name>Migratory - Autoconfigure</name>
     <description>Spring Boot auto-configuration that runs the declared migrations before the application's own Liquibase, and bakes them into native images.</description>
 
+    <!-- Every dependency the code uses is declared, not left to arrive through another one:
+         oss-parent's ci build checks it (dependency:analyze). -->
     <dependencies>
         <dependency>
             <groupId>org.jwcarman.migratory</groupId>
             <artifactId>migratory-core</artifactId>
             <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot</artifactId>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -49,6 +55,30 @@
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-sql</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-beans</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-context</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-jdbc</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>commons-logging</groupId>
+            <artifactId>commons-logging</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-liquibase</artifactId>
             <optional>true</optional>
         </dependency>
@@ -57,6 +87,8 @@
             <artifactId>liquibase-core</artifactId>
             <optional>true</optional>
         </dependency>
+        <!-- An annotation processor: it writes the configuration metadata at compile time, so the
+             code never references it (dependency:analyze is told so below) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-configuration-processor</artifactId>
@@ -64,8 +96,33 @@
         </dependency>
 
         <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-core-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-test</artifactId>
+            <artifactId>spring-boot-test</artifactId>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -74,13 +131,21 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-testcontainers</artifactId>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers</artifactId>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.testcontainers</groupId>
             <artifactId>testcontainers-postgresql</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Only loaded at test run time (a logging backend, whose output the tests capture; a JDBC
+             driver; a connection pool), never referenced from the test code: dependency:analyze is
+             told so below. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-logging</artifactId>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -94,11 +159,6 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-core-test</artifactId>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
             <groupId>org.jwcarman.mimeo</groupId>
             <artifactId>mimeo</artifactId>
             <scope>test</scope>
@@ -107,11 +167,43 @@
 
     <build>
         <plugins>
+            <!-- Sets ${groupId:artifactId:jar} properties, which the argLines below use to load
+                 Mockito and Byte Buddy as agents (the JDK no longer attaches them on the fly). -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>properties</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>analyze-dependencies</id>
+                        <configuration>
+                            <ignoredUnusedDeclaredDependencies combine.children="append">
+                                <ignoredUnusedDeclaredDependency>org.springframework.boot:spring-boot-configuration-processor</ignoredUnusedDeclaredDependency>
+                                <ignoredUnusedDeclaredDependency>org.springframework.boot:spring-boot-starter-logging</ignoredUnusedDeclaredDependency>
+                                <ignoredUnusedDeclaredDependency>com.zaxxer:HikariCP</ignoredUnusedDeclaredDependency>
+                                <ignoredUnusedDeclaredDependency>org.postgresql:postgresql</ignoredUnusedDeclaredDependency>
+                            </ignoredUnusedDeclaredDependencies>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-failsafe-plugin</artifactId>
+                <configuration>
+                    <argLine>@{jacocoArgLine} -javaagent:"${org.mockito:mockito-core:jar}" -javaagent:"${net.bytebuddy:byte-buddy-agent:jar}" -Xshare:off</argLine>
+                </configuration>
+            </plugin>
             <!-- A second test library on the test class path, as its own directory, so the tests
                  see two META-INF/migratory.properties, as an application with two libraries does. -->
             <plugin>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <configuration>
+                    <argLine>@{jacocoArgLine} -javaagent:"${org.mockito:mockito-core:jar}" -javaagent:"${net.bytebuddy:byte-buddy-agent:jar}" -Xshare:off</argLine>
                     <additionalClasspathElements>
                         <additionalClasspathElement>${project.basedir}/src/test/libs/orders</additionalClasspathElement>
                     </additionalClasspathElements>
@@ -122,7 +214,7 @@
 
     <profiles>
         <!-- PIT runs the tests itself and does not read surefire's configuration, so it gets the
-             second test library too -->
+             Mockito agents and the second test library too -->
         <profile>
             <id>pit</id>
             <build>
@@ -131,6 +223,11 @@
                         <groupId>org.pitest</groupId>
                         <artifactId>pitest-maven</artifactId>
                         <configuration>
+                            <jvmArgs>
+                                <value>-javaagent:${org.mockito:mockito-core:jar}</value>
+                                <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
+                                <value>-Xshare:off</value>
+                            </jvmArgs>
                             <additionalClasspathElements>
                                 <additionalClasspathElement>${project.basedir}/src/test/libs/orders</additionalClasspathElement>
                             </additionalClasspathElements>

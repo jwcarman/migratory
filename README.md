@@ -7,7 +7,7 @@
 
 [![CI](https://github.com/jwcarman/migratory/actions/workflows/maven.yml/badge.svg)](https://github.com/jwcarman/migratory/actions/workflows/maven.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/migratory/main/pom.xml&query=//*[local-name()='java.version']/text()&label=Java&color=orange)](https://openjdk.org/)
+[![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/migratory/main/pom.xml&query=//*[local-name()='java.release']/text()&label=Java&color=orange)](https://openjdk.org/)
 [![Maven Central](https://img.shields.io/maven-central/v/org.jwcarman.migratory/migratory-spring-boot-starter)](https://central.sonatype.com/artifact/org.jwcarman.migratory/migratory-spring-boot-starter)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jwcarman/migratory/badge)](https://scorecard.dev/viewer/?uri=github.com/jwcarman/migratory)
 

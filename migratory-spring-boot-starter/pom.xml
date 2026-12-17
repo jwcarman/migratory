@@ -44,4 +44,26 @@
             <artifactId>spring-boot-starter-liquibase</artifactId>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <!-- A starter has no code: its dependencies are what it brings, so dependency:analyze
+                 would call every one of them unused. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>analyze-dependencies</id>
+                        <configuration>
+                            <ignoredUnusedDeclaredDependencies combine.children="append">
+                                <ignoredUnusedDeclaredDependency>org.jwcarman.migratory:migratory-autoconfigure</ignoredUnusedDeclaredDependency>
+                                <ignoredUnusedDeclaredDependency>org.springframework.boot:spring-boot-starter-liquibase</ignoredUnusedDeclaredDependency>
+                            </ignoredUnusedDeclaredDependencies>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
 </project>
