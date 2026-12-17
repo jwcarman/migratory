@@ -8,12 +8,12 @@ Fixes #(issue number)
 
 <!-- Mark the relevant option with an "x" -->
 
-- [ ] 🐛 Bug fix (non-breaking change which fixes an issue)
-- [ ] ✨ New feature (non-breaking change which adds functionality)
-- [ ] 💥 Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] 📝 Documentation update
-- [ ] ♻️ Refactoring (no functional changes)
-- [ ] ✅ Test improvements
+- [ ] Bug fix (non-breaking change which fixes an issue)
+- [ ] New feature (non-breaking change which adds functionality)
+- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
+- [ ] Documentation update
+- [ ] Refactoring (no functional changes)
+- [ ] Test improvements
 
 ## Changes Made
 
@@ -29,7 +29,7 @@ Fixes #(issue number)
 
 - [ ] Unit tests added/updated
 - [ ] Integration tests added/updated
-- [ ] All tests pass locally (`mvn clean verify`)
+- [ ] All tests pass locally (`./mvnw -Pci clean verify`)
 - [ ] Tested against multiple databases (if applicable)
 
 ### Test Configuration
@@ -37,32 +37,25 @@ Fixes #(issue number)
 <!-- Describe your test configuration if relevant -->
 
 - Java version:
+- Spring Boot version (if relevant):
 - Database(s) tested:
-- Spring Boot version (if applicable):
 
 ## Documentation
 
-- [ ] Updated Javadoc for public APIs
 - [ ] Updated README.md (if needed)
-- [ ] Updated CHANGELOG.md
+- [ ] Updated Javadoc for public APIs
 
 ## Code Quality
 
 - [ ] Code follows project style guidelines
 - [ ] Self-review of code performed
-- [ ] Comments added for complex logic
 - [ ] No new compiler warnings introduced
+- [ ] No `@SuppressWarnings` annotations added
 - [ ] SonarCloud checks pass (will be verified by CI)
 
 ## Breaking Changes
 
 <!-- If this is a breaking change, describe the impact and migration path -->
-
-**Impact:**
-<!-- Describe what breaks and why -->
-
-**Migration Guide:**
-<!-- Provide guidance for users to migrate to the new version -->
 
 ## Additional Notes
 

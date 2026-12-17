@@ -1,11 +1,16 @@
-name: 🐛 Bug Report
+name: Bug Report
 description: Report a bug or unexpected behavior
-labels: ["bug", "triage"]
+labels:
+  - "bug"
+  - "triage"
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for taking the time to report a bug! Please fill out the information below.
+
+        **Security issues do not belong here.** Report them privately through this
+        repository's **Security** tab → **Report a vulnerability**.
 
   - type: textarea
     id: description
@@ -22,8 +27,8 @@ body:
       label: Steps to Reproduce
       description: Detailed steps to reproduce the behavior
       placeholder: |
-        1. Configure entity with...
-        2. Call repository method...
+        1. Call ...
+        2. With input ...
         3. Observe error...
     validations:
       required: true
@@ -50,7 +55,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: migratory Version
+      label: Library Version
       description: Which version are you using?
       placeholder: e.g., 1.0.0
     validations:
@@ -61,7 +66,7 @@ body:
     attributes:
       label: Java Version
       description: Which Java version are you running?
-      placeholder: e.g., Java 21
+      placeholder: e.g., Java 25
     validations:
       required: true
 
@@ -69,8 +74,8 @@ body:
     id: spring-boot-version
     attributes:
       label: Spring Boot Version
-      description: Which Spring Boot version (if applicable)?
-      placeholder: e.g., 3.4.2
+      description: Which Spring Boot version are you using, if any?
+      placeholder: e.g., 4.1.2, or "not using Spring"
     validations:
       required: false
 
