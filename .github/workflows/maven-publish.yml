@@ -28,7 +28,7 @@ jobs:
   # Validates the tag, refuses a tag not on main, deploys signed artifacts with SBOMs, and
   # attaches SLSA build provenance to the release. Secrets come from oss-secrets.
   publish:
-    uses: jwcarman/.github/.github/workflows/maven-publish.yml@e7c56517bdf02a5958c12872f593770ec517f124 # 1.0.2
+    uses: jwcarman/.github/.github/workflows/maven-publish.yml@0391222ec0445a77c87e2dd50c81ec57a4645475 # 1.0.3
     permissions:
       contents: write
       id-token: write
