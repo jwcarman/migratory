@@ -1,0 +1,1372 @@
+classPath:
+- {name: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest, hash: 299345341,
+  hierarchicalHash: 11d7a5bd}
+- {name: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest$1, hash: 2909339134,
+  hierarchicalHash: bf40a3bb}
+- {name: org.jwcarman.migratory.autoconfigure.Migrations, hash: 4185621059, hierarchicalHash: f97b8243}
+- {name: org.jwcarman.migratory.autoconfigure.MigrationsTest, hash: 2230961025, hierarchicalHash: 84f9c381}
+- {name: org.jwcarman.migratory.autoconfigure.MigrationsTest$1, hash: 986017041, hierarchicalHash: bfbf3092}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessor, hash: 1547557905,
+  hierarchicalHash: 5c3ddc11}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest, hash: 906660054,
+  hierarchicalHash: 360a88d6}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest$1, hash: 232200857,
+  hierarchicalHash: dcc6d487}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration, hash: 4145308312,
+  hierarchicalHash: f7146298}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$DeclarationsPresentCondition,
+  hash: 4095532423, hierarchicalHash: 1eb31401f}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseMigrationsConfiguration,
+  hash: 4144072861, hierarchicalHash: 1ee15eb35}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseMissingCondition,
+  hash: 1634316223, hierarchicalHash: 1e61874af}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseMissingCondition$BootSupportMissing,
+  hash: 3256804797, hierarchicalHash: 12388957c}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseMissingCondition$LiquibaseCoreMissing,
+  hash: 2347425056, hierarchicalHash: ed548cdf}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseRequiredConfiguration,
+  hash: 755196622, hierarchicalHash: 12417c566}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseRequiredConfiguration$LiquibaseNotRequired,
+  hash: 1987333108, hierarchicalHash: a377aec2}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$MigrationDatabaseCondition,
+  hash: 3745242448, hierarchicalHash: 263eaa240}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$MigrationDatabaseCondition$DataSourceBean,
+  hash: 1617546183, hierarchicalHash: 13fa5a917}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$MigrationDatabaseCondition$JdbcConnectionDetailsBean,
+  hash: 772138674, hierarchicalHash: 10d41c402}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$MigrationDatabaseCondition$LiquibaseUrl,
+  hash: 1177013357, hierarchicalHash: 12563a9bd}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$PropertiesConnectionDetails,
+  hash: 2719249731, hierarchicalHash: 19928d7db}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetector,
+  hash: 1358591705, hierarchicalHash: e705387e}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest,
+  hash: 1888342317, hierarchicalHash: 708dd12d}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzer, hash: 2306302528,
+  hierarchicalHash: 15629f218}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest, hash: 3004516380,
+  hierarchicalHash: b315481c}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibase, hash: 1305447809,
+  hierarchicalHash: 4dcf8d81}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, hash: 349981788,
+  hierarchicalHash: 14dc4c5c}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest$1, hash: 1182985192,
+  hierarchicalHash: 5b5f3844}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest$NoDeclarationsClassLoader,
+  hash: 2252305832, hierarchicalHash: 9b1bc204}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest$OwnLiquibase, hash: 2277201191,
+  hierarchicalHash: 9c97a183}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest$OwnLiquibaseDataSource,
+  hash: 3672563441, hierarchicalHash: efc32b4d}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest$TwoDataSources,
+  hash: 388323832, hierarchicalHash: 2c01a654}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryProperties, hash: 3212226852,
+  hierarchicalHash: bf76b124}
+- {name: org.jwcarman.migratory.autoconfigure.MigratorySliceTest, hash: 1092096257,
+  hierarchicalHash: '41181101'}
+- {name: org.jwcarman.migratory.autoconfigure.MigratorySliceTest$SliceApplication, hash: 1511566049,
+  hierarchicalHash: 9b30bbe2}
+- {name: org.jwcarman.migratory.autoconfigure.MigratoryTestPostgres, hash: 2591425255,
+  hierarchicalHash: 9a7602e7}
+- {name: org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, hash: 1416799413,
+  hierarchicalHash: 5472a4b5}
+- {name: org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest$Application, hash: 386777483,
+  hierarchicalHash: 6b806640}
+- {name: org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest$WithMigratoryOff,
+  hash: 2166412336, hierarchicalHash: d59378e5}
+- {name: org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest$WithMigratoryOn,
+  hash: 360357920, hierarchicalHash: 69ed44d5}
+- {name: org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, hash: 2313063057, hierarchicalHash: 89de8a91}
+- {name: org.jwcarman.migratory.autoconfigure.NativeSchemaLocationTest, hash: 1882731598,
+  hierarchicalHash: 7038344e}
+- {name: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoader, hash: 596033064,
+  hierarchicalHash: 2386be28}
+- {name: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoader$RootResource,
+  hash: 3716706326, hierarchicalHash: 160283bfa}
+- {name: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest, hash: 2295405575,
+  hierarchicalHash: 88d11c07}
+- {name: org.jwcarman.migratory.core.Migration, hash: 2514265645, hierarchicalHash: 95dca62d}
+- {name: org.jwcarman.migratory.core.MigrationDeclarations, hash: 3132527365, hierarchicalHash: bab69305}
+- {name: org.jwcarman.migratory.core.MigrationDeclarations$1, hash: 4206164047, hierarchicalHash: 1b56b8b54}
+- {name: org.jwcarman.migratory.core.MigrationSorter, hash: 1207622108, hierarchicalHash: 47fad9dc}
+- {name: org.jwcarman.migratory.core.MigratoryException, hash: 303993180, hierarchicalHash: 121e915c}
+- {name: org.jwcarman.migratory.core.ResolvedMigrations, hash: 2006567404, hierarchicalHash: 7799c9ec}
+files:
+- name: Migrations.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.Migrations
+    mutants:
+    - line: 43
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigrationsTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigrationsTest]/[method:anUnreadableBakedListFailsNamingIt(java.nio.file.Path)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigrationsTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 43
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:readsResolvedListInAotMode()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 45
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigrationsTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigrationsTest]/[method:anUnreadableBakedListFailsNamingIt(java.nio.file.Path)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigrationsTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 45
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigrationsTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigrationsTest]/[method:onGeneratedArtifactsWithoutABakedListDiscovers()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigrationsTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 47
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigrationsTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigrationsTest]/[method:onGeneratedArtifactsReadsTheBakedList(java.nio.file.Path)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigrationsTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 53
+      method: load
+      methodDesc: (Ljava/lang/ClassLoader;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigrationsTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigrationsTest]/[method:onGeneratedArtifactsWithoutABakedListDiscovers()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigrationsTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigrationsTest, org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+- name: MigratoryAotProcessor.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessor
+    mutants:
+    - line: 55
+      method: processAheadOfTime
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)Lorg/springframework/beans/factory/aot/BeanFactoryInitializationAotContribution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:cycleFailsTheBuild()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 55
+      method: processAheadOfTime
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)Lorg/springframework/beans/factory/aot/BeanFactoryInitializationAotContribution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:noClassLoaderNoContribution()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 56
+      method: processAheadOfTime
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)Lorg/springframework/beans/factory/aot/BeanFactoryInitializationAotContribution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:noBeanNoContribution()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 56
+      method: processAheadOfTime
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)Lorg/springframework/beans/factory/aot/BeanFactoryInitializationAotContribution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:cycleFailsTheBuild()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 60
+      method: processAheadOfTime
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)Lorg/springframework/beans/factory/aot/BeanFactoryInitializationAotContribution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:bakesNonAsciiChangelogPathsExactly()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 65
+      method: lambda$processAheadOfTime$0
+      methodDesc: (Ljava/util/List;Lorg/springframework/aot/generate/GenerationContext;Lorg/springframework/beans/factory/aot/BeanFactoryInitializationCode;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:bakesNonAsciiChangelogPathsExactly()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 69
+      method: lambda$processAheadOfTime$1
+      methodDesc: (Ljava/util/List;Lorg/springframework/aot/generate/GeneratedFiles$FileHandler;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:bakesNonAsciiChangelogPathsExactly()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 69
+      method: lambda$processAheadOfTime$1
+      methodDesc: (Ljava/util/List;Lorg/springframework/aot/generate/GeneratedFiles$FileHandler;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:twoTestContextsShareGeneratedFiles()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+    - line: 70
+      method: lambda$processAheadOfTime$1
+      methodDesc: (Ljava/util/List;Lorg/springframework/aot/generate/GeneratedFiles$FileHandler;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]/[method:bakesNonAsciiChangelogPathsExactly()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryAotProcessorTest]
+- name: MigratoryAutoConfiguration.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$DeclarationsPresentCondition
+    mutants:
+    - line: 231
+      method: matches
+      methodDesc: (Lorg/springframework/context/annotation/ConditionContext;Lorg/springframework/core/type/AnnotatedTypeMetadata;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]/[method:doesNotMatchWithoutAClassLoader()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 231
+      method: matches
+      methodDesc: (Lorg/springframework/context/annotation/ConditionContext;Lorg/springframework/core/type/AnnotatedTypeMetadata;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]/[method:matchesWhenADeclarationIsOnTheClassPath()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 232
+      method: matches
+      methodDesc: (Lorg/springframework/context/annotation/ConditionContext;Lorg/springframework/core/type/AnnotatedTypeMetadata;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]/[method:doesNotMatchWithoutAClassLoader()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]
+    - line: 235
+      method: matches
+      methodDesc: (Lorg/springframework/context/annotation/ConditionContext;Lorg/springframework/core/type/AnnotatedTypeMetadata;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]/[method:matchesWhenADeclarationIsOnTheClassPath()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 235
+      method: matches
+      methodDesc: (Lorg/springframework/context/annotation/ConditionContext;Lorg/springframework/core/type/AnnotatedTypeMetadata;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest]/[method:doesNotMatchWithoutADeclaration()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.DeclarationsPresentConditionTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseMigrationsConfiguration
+    mutants:
+    - line: 99
+      method: migratoryLiquibase
+      methodDesc: (Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseProperties;Lorg/jwcarman/migratory/autoconfigure/MigratoryProperties;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:dropFirstFailsStartup()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 100
+      method: migratoryLiquibase
+      methodDesc: (Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseProperties;Lorg/jwcarman/migratory/autoconfigure/MigratoryProperties;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:dropFirstFailsStartup()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 100
+      method: migratoryLiquibase
+      methodDesc: (Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseProperties;Lorg/jwcarman/migratory/autoconfigure/MigratoryProperties;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:disabledIgnoresBrokenDeclarations(java.nio.file.Path)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 104
+      method: lambda$migratoryLiquibase$0
+      methodDesc: (Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseProperties;)Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:jdbcConnectionDetailsAloneAreADatabaseToMigrate()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 118
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesTheLiquibaseDataSourceWhenThereIsOne()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 118
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:jdbcConnectionDetailsAloneAreADatabaseToMigrate()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 119
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesTheLiquibaseDataSourceWhenThereIsOne()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 122
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseDriverClassNameWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 122
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:jdbcConnectionDetailsAloneAreADatabaseToMigrate()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 125
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseDriverClassNameWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 126
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:readsSpringLiquibasePropertiesWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 129
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:jdbcConnectionDetailsAloneAreADatabaseToMigrate()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 129
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:dropFirstFailsStartup()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 134
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 134
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 137
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [74]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 138
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [79]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 140
+      method: migrationDataSource
+      methodDesc: (Ljavax/sql/DataSource;Lorg/springframework/beans/factory/ObjectProvider;Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [84]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 148
+      method: applyConnectionDetails
+      methodDesc: (Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;Lorg/springframework/boot/jdbc/DataSourceBuilder;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseDriverClassNameWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 148
+      method: applyConnectionDetails
+      methodDesc: (Lorg/springframework/boot/liquibase/autoconfigure/LiquibaseConnectionDetails;Lorg/springframework/boot/jdbc/DataSourceBuilder;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$LiquibaseRequiredConfiguration
+    mutants:
+    - line: 175
+      method: migratoryLiquibaseRequired
+      methodDesc: (Lorg/springframework/core/env/Environment;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryAutoConfiguration$LiquibaseRequiredConfiguration$LiquibaseNotRequired;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:liquibaseMissingButDisabledStarts()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 175
+      method: migratoryLiquibaseRequired
+      methodDesc: (Lorg/springframework/core/env/Environment;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryAutoConfiguration$LiquibaseRequiredConfiguration$LiquibaseNotRequired;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:liquibaseMissingFailsUnderLazyInitialization()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 176
+      method: migratoryLiquibaseRequired
+      methodDesc: (Lorg/springframework/core/env/Environment;Lorg/springframework/core/io/ResourceLoader;)Lorg/jwcarman/migratory/autoconfigure/MigratoryAutoConfiguration$LiquibaseRequiredConfiguration$LiquibaseNotRequired;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:liquibaseMissingButDisabledStarts()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryAutoConfiguration$PropertiesConnectionDetails
+    mutants:
+    - line: 256
+      method: getUsername
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 261
+      method: getPassword
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:readsSpringLiquibasePropertiesWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 266
+      method: getJdbcUrl
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:jdbcConnectionDetailsAloneAreADatabaseToMigrate()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 272
+      method: getDriverClassName
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseDriverClassNameWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 272
+      method: getDriverClassName
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 272
+      method: getDriverClassName
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseDriverClassNameWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+- name: MigratoryDatabaseInitializerDetector.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetector
+    mutants:
+    - line: 47
+      method: getDatabaseInitializerBeanTypes
+      methodDesc: ()Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest]/[method:findsTheRunnerWhenLiquibaseIsPresent()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 47
+      method: getDatabaseInitializerBeanTypes
+      methodDesc: ()Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest]/[method:findsNothingWhenLiquibaseIsMissing()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 48
+      method: getDatabaseInitializerBeanTypes
+      methodDesc: ()Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest]/[method:findsTheRunnerWhenLiquibaseIsPresent()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 55
+      method: getOrder
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest]/[method:comesBeforeEveryOtherDetector()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryDatabaseInitializerDetectorTest,
+        org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest, org.jwcarman.migratory.autoconfigure.MigratorySliceTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+- name: MigratoryFailureAnalyzer.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzer
+    mutants:
+    - line: 36
+      method: analyze
+      methodDesc: (Ljava/lang/Throwable;Lorg/jwcarman/migratory/core/MigratoryException;)Lorg/springframework/boot/diagnostics/FailureAnalysis;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]/[method:includesTheUnderlyingReason()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]
+    - line: 36
+      method: analyze
+      methodDesc: (Ljava/lang/Throwable;Lorg/jwcarman/migratory/core/MigratoryException;)Lorg/springframework/boot/diagnostics/FailureAnalysis;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]/[method:includesTheUnderlyingReason()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]
+    - line: 40
+      method: analyze
+      methodDesc: (Ljava/lang/Throwable;Lorg/jwcarman/migratory/core/MigratoryException;)Lorg/springframework/boot/diagnostics/FailureAnalysis;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]/[method:includesTheUnderlyingReason()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryFailureAnalyzerTest]
+- name: MigratoryLiquibase.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryLiquibase
+    mutants:
+    - line: 84
+      method: getMigrations
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:runsMigrationsInOrderBeforeApplicationLiquibase()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 93
+      method: getDataSource
+      methodDesc: ()Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:readsSpringLiquibasePropertiesWhenBootsLiquibaseStandsDown()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 103
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWhileDisabledWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 103
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 105
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWhileDisabledWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest]
+    - line: 108
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 108
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:dropFirstFailsStartup()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 109
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 112
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:dropFirstFailsStartup()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 112
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 118
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 118
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 124
+      method: afterPropertiesSet
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [84]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 128
+      method: warnNothingDropped
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest]
+    - line: 128
+      method: warnNothingDropped
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest]
+    - line: 144
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 145
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 146
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 147
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:honoursTheDefaultSchemaAndChangelogTable()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 148
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 149
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 150
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [56]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 151
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 152
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [70]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 153
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 153
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 154
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [85]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 156
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [92]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 156
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [92]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 157
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [105]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 160
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [112]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 160
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [112]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 161
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [121]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 163
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [128]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 163
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [128]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 164
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [135]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 166
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [142]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 166
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [142]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:usesSpringLiquibaseUserOnThePrimaryDatabaseWhenNoUrlIsSet()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 167
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [149]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:appliesSpringLiquibaseRunnerSettings()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]
+    - line: 169
+      method: springLiquibase
+      methodDesc: ()Lliquibase/integration/spring/SpringLiquibase;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [154]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 186
+      method: rootChangelog
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 190
+      method: escape
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:springLiquibaseDisabledStillRunsMigratory()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+- name: MigratoryProperties.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.MigratoryProperties
+    mutants:
+    - line: 51
+      method: isEnabled
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 51
+      method: isEnabled
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWhileDisabledWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 69
+      method: isDropFirst
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:migratoryDropFirstWithNoMigrationsWarnsThatNothingIsDropped(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+    - line: 69
+      method: isDropFirst
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest]/[method:withoutMigratoryDropFirstNothingIsDropped()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest]
+- name: RootChangelogResourceLoader.java
+  classes:
+  - name: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoader
+    mutants:
+    - line: 50
+      method: getResource
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 50
+      method: getResource
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 50
+      method: getResource
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 55
+      method: getResources
+      methodDesc: (Ljava/lang/String;)[Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 55
+      method: getResources
+      methodDesc: (Ljava/lang/String;)[Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 55
+      method: getResources
+      methodDesc: (Ljava/lang/String;)[Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:delegatesEveryOtherLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 60
+      method: getClassLoader
+      methodDesc: ()Ljava/lang/ClassLoader;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:delegatesEveryOtherLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 66
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 66
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 71
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 71
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:delegatesEveryOtherLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 74
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [73]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootWhateverPrefixOrLeadingSlashNamesIt()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 74
+      method: isRoot
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [73]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+  - name: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoader$RootResource
+    mutants:
+    - line: 88
+      method: exists
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 93
+      method: getURI
+      methodDesc: ()Ljava/net/URI;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 98
+      method: getFilename
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 103
+      method: contentLength
+      methodDesc: ()J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 108
+      method: getInputStream
+      methodDesc: ()Ljava/io/InputStream;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.MigratoryLiquibaseTest,
+        org.jwcarman.migratory.autoconfigure.MigratorySliceTest, org.jwcarman.migratory.autoconfigure.MimeoTemplateKeyTest,
+        org.jwcarman.migratory.autoconfigure.MimeoTemplateTest, org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 113
+      method: getDescription
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:servesTheRootAtItsLocation()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 118
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:theRootEqualsOnlyItself()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
+    - line: 123
+      method: hashCode
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest.[engine:junit-jupiter]/[class:org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]/[method:theRootEqualsOnlyItself()]
+      killingTestClass: org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest
+      coveringTestClasses: [org.jwcarman.migratory.autoconfigure.RootChangelogResourceLoaderTest]
