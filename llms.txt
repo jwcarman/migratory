@@ -1,0 +1,55 @@
+# migratory
+
+> migratory lets a Spring Boot library ship its own tables: the library declares its Liquibase changelog in `META-INF/migratory.properties`, and migratory finds every declaration on the class path, sorts them by `after` and `before`, and runs them in one Liquibase update before the application's own Liquibase, on the JVM and in GraalVM native images.
+
+Maven coordinates: `org.jwcarman.migratory` (import `migratory-bom`, then add
+`migratory-spring-boot-starter` to the library that owns tables; an application using such
+libraries adds nothing). Requires Java 25 and Spring Boot 4.1 or later. Pre-1.0: the declaration
+file's keys and the `migratory.*` properties may still change; check the
+[changelog](https://github.com/jwcarman/migratory/blob/main/CHANGELOG.md) against the version in
+use, since entries under Unreleased are not in any release yet. The rules an agent needs:
+
+- A library declares exactly one migration, in `src/main/resources/META-INF/migratory.properties`
+  in its own jar. The keys are `name` and `changelog` (required) and `after` and `before`
+  (optional, comma-separated names); any other key fails startup.
+- `name` is unique across the class path: lowercase letters and digits, words joined by single
+  `-`, such as `orders` or `order-history`.
+- `changelog` is `classpath:` followed by a path with no leading `/`, such as
+  `classpath:com/example/orders/db/orders-changelog.xml`. Keep the changelog and everything it
+  includes under a package of the library's own.
+- Never edit a released changeset and never move or rename a changelog file: Liquibase records
+  the path as part of each changeset's identity, so a moved file runs again. Changes only add
+  (tables, nullable columns, indexes).
+- Mistakes in a declaration (a missing key, a bad name, a duplicate name, an ordering cycle) fail
+  startup with Spring Boot's "APPLICATION FAILED TO START" report; the exception underneath is
+  `org.jwcarman.migratory.core.MigratoryException`, unchecked.
+- `migratory.enabled=false` turns migratory off so the application includes the libraries'
+  changelogs in its own; nothing runs twice when switching.
+- To rebuild the schema on every start in development set `migratory.drop-first=true`, never
+  `spring.liquibase.drop-first`, which fails startup while libraries declare migrations.
+- Test a library's migration with `@SpringBootTest` or `@JdbcTest` against a real database;
+  there is no test helper module.
+
+## Setup
+
+- [Getting Started](https://jwcarman.org/migratory/guides/getting-started/index.md): declaring a library's migration, and what an application sees
+- [Declaring Migrations](https://jwcarman.org/migratory/guides/declaring-migrations/index.md): the declaration file, its keys, where the changelog lives, one migration per jar, and what fails startup
+- [Configuration Reference](https://jwcarman.org/migratory/guides/configuration/index.md): every `migratory.*` property and the declaration file's keys
+
+## Ordering and running
+
+- [Ordering](https://jwcarman.org/migratory/guides/ordering/index.md): `after` and `before`, ties, absent names, and ordering against the application's own Liquibase
+- [Changelog Rules](https://jwcarman.org/migratory/guides/changelog-rules/index.md): never edit a released changeset, never move a file, only add; the history table, the settings that apply, rebuilding the schema
+- [Turning It Off](https://jwcarman.org/migratory/guides/turning-it-off/index.md): `migratory.enabled`, including the changelogs by hand, running without Liquibase or without a database
+- [Native Images](https://jwcarman.org/migratory/guides/native-images/index.md): GraalVM native images
+
+## Testing and upgrading
+
+- [Testing](https://jwcarman.org/migratory/guides/testing/index.md): tests in applications and in libraries
+- [Upgrading](https://jwcarman.org/migratory/guides/upgrading/index.md): moving between versions, and moving a library off its own Liquibase runner onto migratory
+
+## Optional
+
+- [Agent Skill](https://jwcarman.org/migratory/agent-skill/index.md): installing migratory's Claude Code skill, which carries the guides and changelog for coding agents
+- [API (Javadoc)](https://jwcarman.org/migratory/api/latest/): the published modules' Javadoc
+- [Every page in one file](https://jwcarman.org/migratory/llms-full.txt)
