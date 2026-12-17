@@ -1,4 +1,9 @@
-# migratory
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo/lockup-dark.svg">
+    <img alt="migratory" src="docs/assets/logo/lockup.svg" width="420">
+  </picture>
+</h1>
 
 [![CI](https://github.com/jwcarman/migratory/actions/workflows/maven.yml/badge.svg)](https://github.com/jwcarman/migratory/actions/workflows/maven.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)

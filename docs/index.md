@@ -1,6 +1,10 @@
-# migratory
+<div class="jw-hero" markdown>
 
-Liquibase migrations for Spring Boot libraries, discovered and run in order.
+# <img class="jw-hero__mark" src="assets/logo/swallow.svg#only-light" alt=""><img class="jw-hero__mark" src="assets/logo/swallow-dark.svg#only-dark" alt="">migratory
+
+<p class="jw-hero__tagline">Liquibase migrations for Spring Boot libraries, discovered and run in order.</p>
+
+</div>
 
 *Are you suggesting coconuts migrate?* No, but your libraries' tables can.
 
