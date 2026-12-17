@@ -47,6 +47,10 @@
              their files are attached to the GitHub Release. -->
         <skipPublishing>true</skipPublishing>
         <cyclonedx.skip>true</cyclonedx.skip>
+        <!-- The examples show how an application declares migratory: through starters, the way a
+             real one would, so oss-parent's dependency:analyze (declare what you use, use what you
+             declare) does not apply to them. -->
+        <mdep.analyze.skip>true</mdep.analyze.skip>
         <maven.javadoc.skip>true</maven.javadoc.skip>
         <maven.source.skip>true</maven.source.skip>
         <skipPitest>true</skipPitest>
