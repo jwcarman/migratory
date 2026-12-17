@@ -27,7 +27,7 @@
     <parent>
         <groupId>org.jwcarman</groupId>
         <artifactId>oss-parent</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <relativePath/>
     </parent>
 
@@ -59,9 +59,7 @@
              profile tests the newest. -->
         <spring-boot.version>4.1.3</spring-boot.version>
 
-        <!-- Plugin versions oss-parent does not manage, or manages at an older version -->
-        <surefire.plugin.version>3.7.0</surefire.plugin.version>
-        <failsafe.plugin.version>3.7.0</failsafe.plugin.version>
+        <!-- Plugin versions oss-parent does not manage -->
         <google-java-format.version>1.35.0</google-java-format.version>
         <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
 
@@ -211,36 +209,21 @@
             </plugin>
             <!-- Every source file carries the Apache header, checked in validate beside the
                  formatting in every build, not only under ci, so a plain build catches a missing one
-                 before compiling. license:format writes the missing ones. The header is oss-parent's;
-                 the excludes are migratory's own. -->
+                 before compiling. license:format writes the missing ones. The header and the
+                 common excludes are oss-parent's; migratory adds its own below. -->
             <plugin>
                 <groupId>com.mycila</groupId>
                 <artifactId>license-maven-plugin</artifactId>
                 <configuration>
                     <licenseSets>
                         <licenseSet>
-                            <excludes combine.self="override">
-                                <exclude>**/README</exclude>
-                                <exclude>**/README.md</exclude>
-                                <!-- **/ also reaches modules the root build walks into but does not
-                                     list, such as migratory-native-tests outside its profile -->
-                                <exclude>**/src/test/resources/**</exclude>
+                            <excludes combine.children="append">
                                 <exclude>**/src/test/libs/**</exclude>
-                                <exclude>**/src/main/resources/**</exclude>
-                                <exclude>LICENSE</exclude>
-                                <exclude>.github/**</exclude>
-                                <exclude>**/*.txt</exclude>
-                                <exclude>**/*.sh</exclude>
-                                <exclude>**/*.md</exclude>
                                 <exclude>specs/**</exclude>
-                                <exclude>docs/**</exclude>
                                 <!-- Local, git-ignored directories: the plugin walks the filesystem,
                                      not the index, so it would scan them anyway. -->
-                                <exclude>.superpowers/**</exclude>
                                 <exclude>.worktrees/**</exclude>
                                 <exclude>.claude/**</exclude>
-                                <!-- the MkDocs build output -->
-                                <exclude>site/**</exclude>
                             </excludes>
                         </licenseSet>
                     </licenseSets>
