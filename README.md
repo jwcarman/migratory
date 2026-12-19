@@ -89,6 +89,12 @@ changelog; nothing runs twice when you switch.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Acknowledgements
+
+Mutation testing runs on [PIT](https://pitest.org) with [Arcmutate](https://www.arcmutate.com),
+which reports surviving mutants on every pull request. Arcmutate provides migratory's licence free
+of charge. Thank you.
+
 ## License
 
 [Apache License 2.0](LICENSE)
