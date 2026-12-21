@@ -53,7 +53,7 @@
 
         <!-- Dependency Versions -->
         <jazzer.version>0.30.0</jazzer.version>
-        <mimeo.version>0.1.0</mimeo.version>
+        <mimeo.version>0.2.0</mimeo.version>
         <!-- The oldest Spring Boot migratory supports: it is built and released against this, so an
              application on any 4.1 or later gets nothing newer than it has. The spring-boot-latest
              profile tests the newest. -->
