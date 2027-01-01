@@ -35,4 +35,5 @@ else that uses the database. Only what is on the class path runs; nobody lists o
 | `migratory-core` | reading, validating and sorting declarations; plain Java |
 | `migratory-bom` | the versions of the modules above |
 
-Start with [Getting Started](guides/getting-started.md).
+Start with [Getting Started](guides/getting-started.md). [What migratory Doesn't Do](guides/limits.md)
+covers Flyway, several data sources, rollback and use without Spring Boot.

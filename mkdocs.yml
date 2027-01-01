@@ -101,6 +101,7 @@ plugins:
           - guides/native-images.md: GraalVM native images
           - guides/testing.md: tests in applications and libraries
           - guides/configuration.md: every property
+          - guides/limits.md: what migratory doesn't do (Flyway, several data sources, rollback, no Spring Boot) and what to do instead
           - guides/upgrading.md: moving between versions, moving a library onto migratory
         Optional:
           - agent-skill.md: installing migratory's Agent Skill in Claude Code and other agents
@@ -120,6 +121,7 @@ nav:
       - Native Images: guides/native-images.md
       - Testing: guides/testing.md
       - Configuration Reference: guides/configuration.md
+      - What migratory Doesn't Do: guides/limits.md
       - Upgrading: guides/upgrading.md
   - Agent Skill: agent-skill.md
   - Reference:

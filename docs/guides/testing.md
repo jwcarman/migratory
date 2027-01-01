@@ -8,12 +8,43 @@ runs before it. Keep such slices on a real database of the kind the libraries' c
 written for:
 
 ```java
+package com.example.app;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.jdbc.test.autoconfigure.AutoConfigureTestDatabase;
+import org.springframework.boot.jdbc.test.autoconfigure.JdbcTest;
+import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
+import org.springframework.jdbc.core.simple.JdbcClient;
+import org.testcontainers.junit.jupiter.Container;
+import org.testcontainers.junit.jupiter.Testcontainers;
+import org.testcontainers.postgresql.PostgreSQLContainer;
+
 @JdbcTest
 @AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
-class OrderRepositoryTest {
-  // ...
+@Testcontainers
+class OrderLineTest {
+
+  @Container @ServiceConnection
+  static final PostgreSQLContainer POSTGRES = new PostgreSQLContainer("postgres:16");
+
+  @Autowired private JdbcClient jdbc;
+
+  @Test
+  void storesAnOrderLine() {
+    jdbc.sql("INSERT INTO inventory_item (id, name) VALUES (1, 'coconut')").update();
+    jdbc.sql("INSERT INTO order_line (id, item_id, quantity) VALUES (1, 1, 2)").update();
+
+    assertThat(jdbc.sql("SELECT quantity FROM order_line").query(Integer.class).single())
+        .isEqualTo(2);
+  }
 }
 ```
+
+`@JdbcTest` is in `spring-boot-starter-jdbc-test`. `@DataJpaTest` is in
+`spring-boot-starter-data-jpa-test`, in the package `org.springframework.boot.data.jpa.test.autoconfigure`.
 
 A slice that never touches the libraries' tables can set `migratory.enabled=false`.
 
@@ -27,7 +58,77 @@ of their own.
 
 ## In a library
 
-Test the library's migration the way an application meets it: a `@SpringBootTest` (or a `@JdbcTest`)
-against a real database, with the library and its starter on the test class path, asserting the
-tables exist. A test that declares the migrations of the libraries this one runs after needs those
-libraries on its test class path too.
+Test the library's migration the way an application meets it: start Spring Boot against a real
+database and check the tables. A library has no application class and no application changelog, so
+the test brings a configuration of its own and turns off Spring Boot's Liquibase run; migratory still
+runs:
+
+```java
+package com.example.orders;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.SpringBootConfiguration;
+import org.springframework.boot.autoconfigure.EnableAutoConfiguration;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
+import org.springframework.jdbc.core.simple.JdbcClient;
+import org.testcontainers.junit.jupiter.Container;
+import org.testcontainers.junit.jupiter.Testcontainers;
+import org.testcontainers.postgresql.PostgreSQLContainer;
+
+// turns off only Spring Boot's own run, which needs an application changelog; migratory still runs
+@SpringBootTest(properties = "spring.liquibase.enabled=false")
+@Testcontainers
+class OrdersMigrationTest {
+
+  @Container @ServiceConnection
+  static final PostgreSQLContainer POSTGRES = new PostgreSQLContainer("postgres:16");
+
+  @Autowired private JdbcClient jdbc;
+
+  @Test
+  void createsTheOrderLineTable() {
+    assertThat(jdbc.sql("SELECT count(*) FROM order_line").query(Long.class).single()).isZero();
+  }
+
+  @SpringBootConfiguration
+  @EnableAutoConfiguration
+  static class TestApplication {}
+}
+```
+
+Its test dependencies, with versions from Spring Boot's dependency management:
+
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-jdbc-test</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-testcontainers</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.testcontainers</groupId>
+    <artifactId>testcontainers-junit-jupiter</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.testcontainers</groupId>
+    <artifactId>testcontainers-postgresql</artifactId>
+    <scope>test</scope>
+</dependency>
+<dependency>
+    <groupId>org.postgresql</groupId>
+    <artifactId>postgresql</artifactId>
+    <scope>test</scope>
+</dependency>
+```
+
+When the library's tables reference another library's, that library has to be on the test class path too.
+migratory has no test module of its own.
