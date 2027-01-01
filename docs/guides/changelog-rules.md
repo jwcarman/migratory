@@ -6,7 +6,20 @@ cannot enforce them.
 ## A released changeset is never edited
 
 Liquibase records a checksum for each changeset it runs and fails startup when a recorded
-changeset's content changes. A change to a table is a new changeset.
+changeset's content changes. A change to a table is a new changeset, added
+after the released ones in the same file:
+
+```xml
+<!-- added to orders-changelog.xml, after the released orders-1 -->
+<changeSet id="orders-2" author="example">
+    <addColumn tableName="order_line">
+        <column name="note" type="varchar(200)"/>
+    </addColumn>
+    <createIndex tableName="order_line" indexName="ix_order_line_item">
+        <column name="item_id"/>
+    </createIndex>
+</changeSet>
+```
 
 ## A changelog file never moves
 
@@ -19,6 +32,21 @@ or set the changelog's `logicalFilePath` to the old path.
 New tables, new nullable columns, new indexes. During a rolling deploy an older instance keeps
 running against the new schema; a dropped or renamed column breaks it. A release that has to remove
 something says so in its upgrade notes.
+
+## Undoing a released change
+
+migratory has no rollback: it only runs changesets forward, never runs a changeset's `<rollback>`
+block, and ignores `spring.liquibase.rollback-file`. To undo a released change, add a changeset that
+reverses it:
+
+```xml
+<!-- added to orders-changelog.xml: undoes the index orders-2 created -->
+<changeSet id="orders-3" author="example">
+    <dropIndex tableName="order_line" indexName="ix_order_line_item"/>
+</changeSet>
+```
+
+Never use `migratory.drop-first` to undo a change: it deletes every table and all the data in the schema.
 
 ## Where the history goes
 
@@ -38,6 +66,12 @@ primary data source's URL, else the primary `DataSource`; and `spring.liquibase.
 
 Settings about the application's own changelog do not apply: `contexts`, `label-filter`,
 `parameters`, `rollback-file`, `tag`, `clear-checksums`, `test-rollback-on-update`.
+
+So an application cannot filter the libraries' changesets by context or label: migratory runs every
+one, including those with a `context` or `labels` attribute, whatever `spring.liquibase.contexts` and
+`spring.liquibase.label-filter` say. A library leaves test data and optional tables out of its changelog.
+An application that has to filter sets `migratory.enabled=false` and includes the changelogs in its
+own, where its contexts and label filter apply; see [Turning It Off](turning-it-off.md).
 
 ## Rebuilding the schema on every start
 

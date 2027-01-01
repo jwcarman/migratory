@@ -4,7 +4,7 @@
 
 Maven coordinates: `org.jwcarman.migratory` (import `migratory-bom`, then add
 `migratory-spring-boot-starter` to the library that owns tables; an application using such
-libraries adds nothing). Requires Java 25 and Spring Boot 4.1 or later. Pre-1.0: the declaration
+libraries adds no dependency). Requires Java 25 and Spring Boot 4.1 or later. Pre-1.0: the declaration
 file's keys and the `migratory.*` properties may still change; check the
 [changelog](https://github.com/jwcarman/migratory/blob/main/CHANGELOG.md) against the version in
 use, since entries under Unreleased are not in any release yet. The rules an agent needs:
@@ -23,6 +23,13 @@ use, since entries under Unreleased are not in any release yet. The rules an age
 - Mistakes in a declaration (a missing key, a bad name, a duplicate name, an ordering cycle) fail
   startup with Spring Boot's "APPLICATION FAILED TO START" report; the exception underneath is
   `org.jwcarman.migratory.core.MigratoryException`, unchecked.
+- An application with no Liquibase changelog of its own sets `spring.liquibase.enabled=false`
+  (migratory still runs) or adds an empty changelog; without either, Spring Boot's Liquibase fails
+  startup.
+- There is no rollback: to undo a released change, add a changeset that reverses it. Never use
+  `migratory.drop-first` for that; it deletes everything in the schema.
+- migratory runs Liquibase changelogs only, in Spring Boot only, against one database, every
+  changeset whatever its context or label. It does not run Flyway migrations.
 - `migratory.enabled=false` turns migratory off so the application includes the libraries'
   changelogs in its own; nothing runs twice when switching.
 - To rebuild the schema on every start in development set `migratory.drop-first=true`, never
@@ -42,6 +49,7 @@ use, since entries under Unreleased are not in any release yet. The rules an age
 - [Changelog Rules](https://jwcarman.org/migratory/guides/changelog-rules/index.md): never edit a released changeset, never move a file, only add; the history table, the settings that apply, rebuilding the schema
 - [Turning It Off](https://jwcarman.org/migratory/guides/turning-it-off/index.md): `migratory.enabled`, including the changelogs by hand, running without Liquibase or without a database
 - [Native Images](https://jwcarman.org/migratory/guides/native-images/index.md): GraalVM native images
+- [What migratory Doesn't Do](https://jwcarman.org/migratory/guides/limits/index.md): Flyway, several data sources, Java declarations, no Spring Boot, rollback, contexts and labels, and what to do instead
 
 ## Testing and upgrading
 

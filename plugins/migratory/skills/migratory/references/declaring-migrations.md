@@ -17,6 +17,41 @@ after=who-jdbc
 
 Whitespace around values and names is ignored, as are empty entries (`after=a, b,`).
 
+## Referencing another library's table
+
+A library whose tables have a foreign key to another library's table runs `after` it. Here `orders`
+references the `inventory_item` table, which the `inventory` library creates:
+
+```properties
+# src/main/resources/META-INF/migratory.properties
+name=orders
+changelog=classpath:com/example/orders/db/orders-changelog.xml
+after=inventory
+```
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- src/main/resources/com/example/orders/db/orders-changelog.xml -->
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet id="orders-1" author="example">
+        <createTable tableName="order_line">
+            <column name="id" type="bigint"><constraints primaryKey="true"/></column>
+            <column name="item_id" type="bigint">
+                <!-- inventory_item is the inventory library's table -->
+                <constraints nullable="false" foreignKeyName="fk_order_line_item" references="inventory_item(id)"/>
+            </column>
+            <column name="quantity" type="int"><constraints nullable="false"/></column>
+        </createTable>
+    </changeSet>
+</databaseChangeLog>
+```
+
+`after` only orders the two. When the foreign key is required, the library also depends on the
+`inventory` library, so that it is always on the class path: a name nobody declares is ignored, and the
+changeset would then fail for want of the table.
+
 ## What fails startup
 
 Startup fails with Spring Boot's short "APPLICATION FAILED TO START" report, naming the file's

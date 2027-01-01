@@ -46,16 +46,23 @@ starter's version) before using anything.
 - Never edit a released changeset; add a new one.
 - Never move or rename a changelog file: its path is part of every changeset's identity.
 - Only add: tables, nullable columns, indexes. See `references/changelog-rules.md`.
+- There is no rollback: to undo a released change, add a changeset that reverses it. Never use
+  `migratory.drop-first` for that; it deletes everything in the schema.
+
+For Flyway, several data sources, contexts and labels, or use without Spring Boot, read
+`references/limits.md` first: migratory doesn't do these, and it says what to do instead.
 
 ## Moving a library onto migratory
 
 Keep the existing changelog at its existing path and declare it; remove the library's own runner;
-tell applications to drop their include of it. Liquibase records the same path either way, so
-nothing runs again. See `references/upgrading.md`.
+tell applications to drop their include of it. Nothing runs again if the changesets are already in
+the application's history table. If the library's runner had a history table of its own, its rows have
+to be copied first: see `references/upgrading.md`.
 
 ## Applications
 
-An application using such libraries adds nothing. To include the changelogs by hand instead, set
+An application using such libraries adds no dependency. If it has no Liquibase changelog of its own, set
+`spring.liquibase.enabled=false` (migratory still runs) or add an empty one. To include the changelogs by hand instead, set
 `migratory.enabled=false` (`references/turning-it-off.md`).
 
 To rebuild the database on every start in development, set `migratory.drop-first=true`, never
